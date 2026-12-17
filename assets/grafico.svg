@@ -1,0 +1,32 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="880" height="502" viewBox="0 0 880 502" font-family="Segoe UI, Arial, sans-serif">
+<rect width="880" height="502" fill="#04121c"/>
+<rect x="12" y="12" width="856" height="478" rx="18" fill="#07202f" stroke="#0e3a4d"/>
+<text x="28" y="52" font-size="26" font-weight="700" fill="#e8fbff">ARA 1282 — Meeting hours vs goal</text>
+<text x="28" y="78" font-size="14" fill="#7fd8ea">Person-hours per team/week · goal 40 h · demo 2026-12-17</text>
+<text x="28" y="124" font-size="14" fill="#c9f4fb">Platform · 2026-W50</text>
+<rect x="210" y="104" width="550.0" height="24" rx="7" fill="#ff5470" opacity="0.88"/>
+<text x="770.0" y="122" font-size="14" font-weight="700" fill="#e8fbff">58 h · 145.0%</text>
+<text x="28" y="168" font-size="14" fill="#c9f4fb">Product · 2026-W50</text>
+<rect x="210" y="148" width="455.2" height="24" rx="7" fill="#ff5470" opacity="0.88"/>
+<text x="675.2" y="166" font-size="14" font-weight="700" fill="#e8fbff">48 h · 120.0%</text>
+<text x="28" y="212" font-size="14" fill="#c9f4fb">Design · 2026-W50</text>
+<rect x="210" y="192" width="320.0" height="24" rx="7" fill="#00e5ff" opacity="0.88"/>
+<text x="540.0" y="210" font-size="14" font-weight="700" fill="#e8fbff">33.75 h · 84.4%</text>
+<text x="28" y="256" font-size="14" fill="#c9f4fb">Support · 2026-W50</text>
+<rect x="210" y="236" width="284.5" height="24" rx="7" fill="#00e5ff" opacity="0.88"/>
+<text x="504.5" y="254" font-size="14" font-weight="700" fill="#e8fbff">30 h · 75.0%</text>
+<text x="28" y="300" font-size="14" fill="#c9f4fb">Platform · 2026-W51</text>
+<rect x="210" y="280" width="417.2" height="24" rx="7" fill="#ff5470" opacity="0.88"/>
+<text x="637.2" y="298" font-size="14" font-weight="700" fill="#e8fbff">44 h · 110.0%</text>
+<text x="28" y="344" font-size="14" fill="#c9f4fb">Product · 2026-W51</text>
+<rect x="210" y="324" width="391.2" height="24" rx="7" fill="#ff5470" opacity="0.88"/>
+<text x="611.2" y="342" font-size="14" font-weight="700" fill="#e8fbff">41.25 h · 103.1%</text>
+<text x="28" y="388" font-size="14" fill="#c9f4fb">Support · 2026-W51</text>
+<rect x="210" y="368" width="256.0" height="24" rx="7" fill="#00e5ff" opacity="0.88"/>
+<text x="476.0" y="386" font-size="14" font-weight="700" fill="#e8fbff">27 h · 67.5%</text>
+<text x="28" y="432" font-size="14" fill="#c9f4fb">Design · 2026-W51</text>
+<rect x="210" y="412" width="227.6" height="24" rx="7" fill="#00e5ff" opacity="0.88"/>
+<text x="447.6" y="430" font-size="14" font-weight="700" fill="#e8fbff">24 h · 60.0%</text>
+<line x1="589.3" y1="96" x2="589.3" y2="448" stroke="#ffe45e" stroke-width="2" stroke-dasharray="6 5"/>
+<text x="595.3" y="468" font-size="13" fill="#ffe45e">goal 40 h</text>
+</svg>
