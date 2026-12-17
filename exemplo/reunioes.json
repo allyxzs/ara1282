@@ -1,0 +1,30 @@
+{
+  "goal_hours_per_week": 40,
+  "records": [
+    {
+      "team": "Platform",
+      "week": "2026-W51",
+      "meetings": 13,
+      "total_hours": 44.0,
+      "people": 9,
+      "hourly_cost": 85
+    },
+    {
+      "team": "Design",
+      "week": "2026-W51",
+      "meetings": 8,
+      "duration_hours": 0.5,
+      "participants": 6,
+      "people": 6,
+      "hourly_cost": 70
+    },
+    {
+      "team": "Support",
+      "week": "2026-W51",
+      "meetings": 9,
+      "total_hours": 27.0,
+      "people": 8,
+      "hourly_cost": 55
+    }
+  ]
+}
